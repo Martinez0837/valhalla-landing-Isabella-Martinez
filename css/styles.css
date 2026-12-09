@@ -119,3 +119,88 @@ footer {
   margin: 0;
   line-height: 1.5;
 }
+
+.fa-code {
+  font-size: 32px;
+  color: #c8f08f;
+}
+
+/* Base */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Separar cada sección y centrar el contenido */
+section {
+  max-width: 1100px;
+  margin: 0 auto;      /* centra la sección */
+  padding: 80px 24px;  /* espacio arriba/abajo y a los lados */
+}
+
+/* Títulos y textos */
+h1 {
+  font-size: 48px;
+  margin-bottom: 16px;
+  display: flex;git 
+}
+
+h2 {
+  font-size: 32px;
+  margin-bottom: 16px;
+}
+
+p {
+  max-width: 650px;    /* evita líneas larguísimas */
+  margin-bottom: 24px;
+  color: #cbd5e1;
+  justify-content: center;
+ 
+  
+}
+
+/* Botones */
+button {
+  background: #c8f08f;
+  color: #111827;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+/* Formulario */
+input {
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 1px solid #374151;
+  background: #1f2937;
+  color: #fff;
+  margin: 0 8px;
+}
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.service-card {
+  background: #1f2937;
+  padding: 24px;
+  border-radius: 12px;
+}
+
+.faq-item {
+  margin-bottom: 24px;
+}

@@ -5,7 +5,15 @@ Landing page responsive para una empresa de software, con barra de navegación, 
 ## Tecnologías
 
 - HTML5
-- CSS3 (Flexbox)
+- CSS3 (Flexbox y Grid)
+- Font Awesome
+
+## Estructura
+
+├── index.html
+├── style.css
+├── img/
+└── README.md
 
 ## Secciones
 
@@ -14,6 +22,10 @@ Landing page responsive para una empresa de software, con barra de navegación, 
 - Servicios
 - Preguntas frecuentes
 - Testimonios
+
+## Licencia
+
+Este proyecto está bajo la licencia MIT.
 
 ## Cómo usarlo
 
